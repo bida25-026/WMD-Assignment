@@ -4,8 +4,9 @@ body{
 
     font-family: 'Poppins', sans-serif;
 
-    background: url("cafe-setting.jpg") no-repeat center center fixed;
-    background-size: cover;
+   background: url("./cafe-setting.jpg") no-repeat center center fixed;
+background-size: cover;
+
 
     color: white;
 
