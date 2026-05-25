@@ -8,7 +8,7 @@
     <meta name="viewport"
     content="width=device-width, initial-scale=1.0">
 
-    <title>Reservations - Aesthetic Café</title>
+    <title>Contact Us - Aesthetic Café</title>
 
     <!-- BOOTSTRAP -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
@@ -22,12 +22,16 @@
     <link rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-    <!-- CSS -->
+    <!-- CUSTOM CSS -->
     <link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor"></div>
+<div class="cursor-dot"></div>
 
 <!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
@@ -49,7 +53,7 @@
 
         </button>
 
-        <!-- LINKS -->
+        <!-- NAV LINKS -->
         <div class="collapse navbar-collapse justify-content-end"
         id="navbarNav">
 
@@ -74,13 +78,13 @@
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="contact.html">
+                    <a class="nav-link active" href="contact.html">
                         Contact
                     </a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link active" href="reservation.html">
+                    <a class="nav-link" href="reservation.html">
                         Reservations
                     </a>
                 </li>
@@ -93,63 +97,215 @@
 
 </nav>
 
-<!-- RESERVATION SECTION -->
-<section class="reservation-page">
+<!-- HERO -->
+<section class="contact-hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="container text-center">
+
+        <h1 class="contact-title">
+            Get In Touch
+        </h1>
+
+        <p class="contact-subtitle">
+            We'd love to hear from you.
+            Reach out for reservations,
+            collaborations or enquiries.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-page py-5">
 
     <div class="container">
 
-        <div class="reservation-container">
+        <div class="row g-5 align-items-center">
 
-            <h1>
-                Book A Table
-            </h1>
+            <!-- LEFT INFO -->
+            <div class="col-lg-5">
 
-            <p>
-                Reserve your perfect café experience today.
-            </p>
+                <div class="contact-info-box">
 
-            <form>
+                    <h2>
+                        Contact Information
+                    </h2>
 
-                <input type="text"
-                placeholder="Full Name"
-                required>
+                    <p class="contact-text">
+                        Experience luxury dining,
+                        handcrafted coffee and
+                        unforgettable moments
+                        in the heart of Gaborone.
+                    </p>
 
-                <input type="email"
-                placeholder="Email Address"
-                required>
+                    <!-- PHONE -->
+                    <div class="info-card">
 
-                <input type="tel"
-                placeholder="Phone Number"
-                required>
+                        <i class="fas fa-phone"></i>
 
-                <input type="date"
-                required>
+                        <div>
 
-                <input type="time"
-                required>
+                            <h5>Phone</h5>
 
-                <input type="number"
-                placeholder="Number Of Guests"
-                required>
+                            <p>+267 123 4567</p>
 
-                <textarea
-                placeholder="Special Requests"></textarea>
+                        </div>
 
-                <button type="submit"
-                class="btn hero-btn">
+                    </div>
 
-                    Reserve Now
+                    <!-- EMAIL -->
+                    <div class="info-card">
 
-                </button>
+                        <i class="fas fa-envelope"></i>
 
-            </form>
+                        <div>
+
+                            <h5>Email</h5>
+
+                            <p>aestheticcafe@gmail.com</p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- LOCATION -->
+                    <div class="info-card">
+
+                        <i class="fas fa-location-dot"></i>
+
+                        <div>
+
+                            <h5>Location</h5>
+
+                            <p>Gaborone, Botswana</p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- HOURS -->
+                    <div class="info-card">
+
+                        <i class="fas fa-clock"></i>
+
+                        <div>
+
+                            <h5>Opening Hours</h5>
+
+                            <p>
+                                Mon - Sun <br>
+                                8:00 AM - 11:00 PM
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT FORM -->
+            <div class="col-lg-7">
+
+                <div class="contact-form-box">
+
+                    <h2 class="mb-4">
+                        Send Us A Message
+                    </h2>
+
+                    <form>
+
+                        <div class="row">
+
+                            <!-- NAME -->
+                            <div class="col-md-6 mb-4">
+
+                                <input type="text"
+                                class="form-control luxury-input"
+                                placeholder="Your Name"
+                                required>
+
+                            </div>
+
+                            <!-- EMAIL -->
+                            <div class="col-md-6 mb-4">
+
+                                <input type="email"
+                                class="form-control luxury-input"
+                                placeholder="Your Email"
+                                required>
+
+                            </div>
+
+                        </div>
+
+                        <!-- SUBJECT -->
+                        <div class="mb-4">
+
+                            <input type="text"
+                            class="form-control luxury-input"
+                            placeholder="Subject">
+
+                        </div>
+
+                        <!-- MESSAGE -->
+                        <div class="mb-4">
+
+                            <textarea
+                            class="form-control luxury-input"
+                            rows="6"
+                            placeholder="Your Message"></textarea>
+
+                        </div>
+
+                        <!-- BUTTON -->
+                        <button type="submit"
+                        class="btn hero-btn">
+
+                            Send Message
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
 
         </div>
 
     </div>
 
 </section>
-<footer class="custom-footer text-white pt-5 pb-4"></footer>
+
+<!-- CTA -->
+<section class="cta-section text-center py-5">
+
+    <div class="container">
+
+        <h1>
+            Reserve Your Luxury Experience
+        </h1>
+
+        <p>
+            Coffee, cocktails and unforgettable memories await.
+        </p>
+
+        <a href="reservation.html"
+        class="btn hero-btn">
+            Book A Table
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="custom-footer text-white pt-5 pb-4">
 
     <div class="container text-md-start">
 
@@ -163,8 +319,10 @@
                 </h2>
 
                 <p class="text-light">
-                    Premium coffee, luxury dining and unforgettable
-                    aesthetic experiences in the heart of Gaborone.
+                    Premium coffee, luxury dining
+                    and unforgettable aesthetic
+                    experiences in the heart
+                    of Gaborone.
                 </p>
 
             </div>
@@ -204,13 +362,6 @@
                     </a>
                 </p>
 
-                <p>
-                    <a href="reservation.html"
-                    class="text-light text-decoration-none">
-                        Reservations
-                    </a>
-                </p>
-
             </div>
 
             <!-- CONTACT -->
@@ -246,30 +397,22 @@
 
                 <a href="#"
                 class="btn btn-outline-light btn-floating m-1">
-
                     <i class="fab fa-instagram"></i>
-
                 </a>
 
                 <a href="#"
                 class="btn btn-outline-light btn-floating m-1">
-
                     <i class="fab fa-facebook-f"></i>
-
                 </a>
 
                 <a href="#"
                 class="btn btn-outline-light btn-floating m-1">
-
                     <i class="fab fa-tiktok"></i>
-
                 </a>
 
                 <a href="#"
                 class="btn btn-outline-light btn-floating m-1">
-
                     <i class="fab fa-twitter"></i>
-
                 </a>
 
             </div>
@@ -291,6 +434,12 @@
     </div>
 
 </footer>
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- CUSTOM JS -->
+<script src="script.js"></script>
 
 </body>
 </html>
