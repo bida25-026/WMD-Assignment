@@ -1,142 +1,337 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Home - Aesthetic Café</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aesthetic Café - Home</title>
+    <!-- BOOTSTRAP -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-</head>
 
+<!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- YOUR CSS -->
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 <body>
-<div class="overlay">
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-    <div class="container-fluid">
 
-        <a class="navbar-brand" href="index.html">
+  
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+
+    <div class="container">
+
+        <!-- LOGO -->
+        <a class="navbar-brand logo" href="index.html">
             Aesthetic Café
         </a>
 
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <!-- MOBILE BUTTON -->
+        <button class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+
             <span class="navbar-toggler-icon"></span>
+
         </button>
 
-        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <!-- LINKS -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+
             <ul class="navbar-nav">
 
-                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
-                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                <li class="nav-item"><a class="nav-link" href="thankyou.html">Thank You</a></li>
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="menu.html">Menu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="reservation.html">Reservations</a>
+                </li>
 
             </ul>
+
         </div>
 
     </div>
-</nav>
-
-        <!-- SEARCH BAR -->
-
-        <form class="d-flex">
-
-            <input class="form-control search-bar" type="search" placeholder="Search...">
-
-        </form>
-
-    </div>
 
 </nav>
-    
-<div class="home-layout">
+    <!-- HERO CONTENT -->
+    <div class="hero-content container">
 
-    <!-- LEFT -->
-    <div class="home-text">
-        <h1 class="welcome-title">Welcome to Aesthetic Café</h1>
-        <p class="welcome-sub">Relax. Eat. Enjoy.</p>
-    </div>
+        <div class="row align-items-center">
 
-    <!-- RIGHT -->
-    <div class="home-slider">
-        <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
-            <div class="carousel-inner">
+            <!-- TEXT -->
+            <div class="col-md-6 home-text">
 
-                <div class="carousel-item active">
-                    <img src="aesthetic.jpg">
-                </div>
+                <p class="small-intro">LUXURY • COFFEE • COCKTAILS</p>
 
-                <div class="carousel-item">
-                    <img src="relax.jpg">
+                <h1 class="welcome-title">
+                    Welcome To <br> Aesthetic Café
+                </h1>
+
+                <p class="hero-subtext">
+                    Experience handcrafted coffee, premium dining and unforgettable aesthetic moments in Gaborone.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="menu.html" class="btn hero-btn">Explore Menu</a>
+                    <a href="reservation.html" class="btn hero-btn-outline">Book A Table</a>
                 </div>
 
             </div>
-        </div>
-    </div>
 
-</div>
+            <!-- SLIDER -->
+            <div class="col-md-6 home-slider">
 
-   <div class="promo-section">
-   
-</div>
-<section class="promo-wrapper">
+                <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
 
-    <div class="promo-heading">
-        <h1>Today's Specials</h1>
-        <p>Handcrafted drinks and desserts made to elevate your café experience.</p>
-    </div>
+                    <div class="carousel-inner">
 
-    <div class="promo-section">
-        ...
-    </div>
+                        <div class="carousel-item active">
+                            <img src="images/aesthetic.jpg" class="d-block w-100 slider-img">
+                        </div>
 
-</section>
-    <div class="promo-section">
+                        <div class="carousel-item">
+                            <img src="images/relax.jpg" class="d-block w-100 slider-img">
+                        </div>
 
-        <div class="promo-card">
-            <img src="latte.jpg">
-            <h3>Buy 1 Get 1 Free</h3>
-            <p>Before 11AM ☕</p>
-        </div>
+                        <div class="carousel-item">
+                            <img src="images/latte.jpg" class="d-block w-100 slider-img">
+                        </div>
 
-        <div class="promo-card">
-            <img src="combo.jpg">
-            <h3>Sweet Combo</h3>
-            <p>Espresso + Cake Slice P100</p>
+                    </div>
+
+                </div>
+
+            </div>
+
         </div>
 
     </div>
 
 </section>
-</div>
-<footer>
 
-    <div class="footer-content">
+<!-- FEATURES -->
+<section class="features-section container">
 
-        <div>
-            <h3>Aesthetic Café</h3>
-            <p>Elegant café & cocktail experience.</p>
+    <div class="feature-card">
+        <i class="fas fa-mug-hot"></i>
+        <h3>Premium Coffee</h3>
+        <p>Fresh handcrafted coffee made daily by expert baristas.</p>
+    </div>
+
+    <div class="feature-card">
+        <i class="fas fa-cake-candles"></i>
+        <h3>Luxury Desserts</h3>
+        <p>Elegant cakes and sweet treats.</p>
+    </div>
+
+    <div class="feature-card">
+        <i class="fas fa-wifi"></i>
+        <h3>Relaxing Space</h3>
+        <p>Perfect for studying, meetings and dates.</p>
+    </div>
+
+</section>
+
+<!-- PROMO -->
+<section class="promo-wrapper container">
+
+    <div class="promo-heading text-center">
+        <p class="special-tag">TODAY'S SPECIALS</p>
+        <h1>Crafted With Passion</h1>
+        <p>Handcrafted drinks and desserts to elevate your experience.</p>
+    </div>
+
+    <div class="row">
+
+        <div class="col-md-6 promo-card">
+            <img src="images/latte.jpg" class="img-fluid">
+            <div class="promo-content">
+                <h3>Buy 1 Get 1 Free</h3>
+                <p>Before 11AM ☕</p>
+            </div>
         </div>
 
-        <div>
-            <h4>Contact</h4>
-            <p>Phone: +267 123 4567</p>
-            <p>Email: info@aestheticcafe.com</p>
-        </div>
-
-        <div>
-            <h4>Location</h4>
-            <p>Gaborone, Botswana</p>
-        </div>
-
-        <div>
-            <h4>Hours</h4>
-            <p>Mon - Sun: 8AM - 10PM</p>
+        <div class="col-md-6 promo-card">
+            <img src="images/combo.jpg" class="img-fluid">
+            <div class="promo-content">
+                <h3>Sweet Combo</h3>
+                <p>Espresso + Cake Slice P100</p>
+            </div>
         </div>
 
     </div>
 
-    <p class="rights">© 2026 Aesthetic Café. All rights reserved.</p>
+</section>
+
+<!-- CTA -->
+<section class="cta-section text-center">
+
+    <h1>Reserve Your Perfect Café Experience</h1>
+    <p>Enjoy premium coffee, cocktails and unforgettable moments.</p>
+
+    <a href="reservation.html" class="btn hero-btn">
+        Make Reservation
+    </a>
+
+</section>
+<!-- FOOTER -->
+<footer class="custom-footer text-white pt-5 pb-4"></footer>
+
+    <div class="container text-md-start">
+
+        <div class="row">
+
+            <!-- BRAND -->
+            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+
+                <h2 class="fw-bold text-warning">
+                    Aesthetic Café
+                </h2>
+
+                <p class="text-light">
+                    Premium coffee, luxury dining and unforgettable
+                    aesthetic experiences in the heart of Gaborone.
+                </p>
+
+            </div>
+
+            <!-- LINKS -->
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+
+                <h5 class="text-warning mb-4">
+                    Quick Links
+                </h5>
+
+                <p>
+                    <a href="index.html"
+                    class="text-light text-decoration-none">
+                        Home
+                    </a>
+                </p>
+
+                <p>
+                    <a href="menu.html"
+                    class="text-light text-decoration-none">
+                        Menu
+                    </a>
+                </p>
+
+                <p>
+                    <a href="about.html"
+                    class="text-light text-decoration-none">
+                        About
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html"
+                    class="text-light text-decoration-none">
+                        Contact
+                    </a>
+                </p>
+
+                <p>
+                    <a href="reservation.html"
+                    class="text-light text-decoration-none">
+                        Reservations
+                    </a>
+                </p>
+
+            </div>
+
+            <!-- CONTACT -->
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4">
+
+                <h5 class="text-warning mb-4">
+                    Contact
+                </h5>
+
+                <p>
+                    <i class="fas fa-phone me-2"></i>
+                    +267 123 4567
+                </p>
+
+                <p>
+                    <i class="fas fa-envelope me-2"></i>
+                    info@aestheticcafe.com
+                </p>
+
+                <p>
+                    <i class="fas fa-location-dot me-2"></i>
+                    Gaborone, Botswana
+                </p>
+
+            </div>
+
+            <!-- SOCIAL -->
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-4">
+
+                <h5 class="text-warning mb-4">
+                    Follow Us
+                </h5>
+
+                <a href="#"
+                class="btn btn-outline-light btn-floating m-1">
+
+                    <i class="fab fa-instagram"></i>
+
+                </a>
+
+                <a href="#"
+                class="btn btn-outline-light btn-floating m-1">
+
+                    <i class="fab fa-facebook-f"></i>
+
+                </a>
+
+                <a href="#"
+                class="btn btn-outline-light btn-floating m-1">
+
+                    <i class="fab fa-tiktok"></i>
+
+                </a>
+
+                <a href="#"
+                class="btn btn-outline-light btn-floating m-1">
+
+                    <i class="fab fa-twitter"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <hr class="mb-4">
+
+        <!-- COPYRIGHT -->
+        <div class="text-center">
+
+            <p class="mb-0">
+                © 2026 Aesthetic Café.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
 
 </footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
