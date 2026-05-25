@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Reservations - Aesthetic Café</title>
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+
+    <div class="container">
+
+        <!-- LOGO -->
+        <a class="navbar-brand logo" href="index.html">
+            Aesthetic Café
+        </a>
+
+        <!-- MOBILE BUTTON -->
+        <button class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <!-- LINKS -->
+        <div class="collapse navbar-collapse justify-content-end"
+        id="navbarNav">
+
+            <ul class="navbar-nav">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="menu.html">
+                        Menu
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">
+                        About
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">
+                        Contact
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="reservation.html">
+                        Reservations
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- RESERVATION SECTION -->
+<section class="reservation-page">
+
+    <div class="container">
+
+        <div class="reservation-container">
+
+            <h1>
+                Book A Table
+            </h1>
+
+            <p>
+                Reserve your perfect café experience today.
+            </p>
+
+            <form>
+
+                <input type="text"
+                placeholder="Full Name"
+                required>
+
+                <input type="email"
+                placeholder="Email Address"
+                required>
+
+                <input type="tel"
+                placeholder="Phone Number"
+                required>
+
+                <input type="date"
+                required>
+
+                <input type="time"
+                required>
+
+                <input type="number"
+                placeholder="Number Of Guests"
+                required>
+
+                <textarea
+                placeholder="Special Requests"></textarea>
+
+                <button type="submit"
+                class="btn hero-btn">
+
+                    Reserve Now
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+<footer class="custom-footer text-white pt-5 pb-4"></footer>
+
+    <div class="container text-md-start">
+
+        <div class="row">
+
+            <!-- BRAND -->
+            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+
+                <h2 class="fw-bold text-warning">
+                    Aesthetic Café
+                </h2>
+
+                <p class="text-light">
+                    Premium coffee, luxury dining and unforgettable
+                    aesthetic experiences in the heart of Gaborone.
+                </p>
+
+            </div>
+
+            <!-- LINKS -->
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+
+                <h5 class="text-warning mb-4">
+                    Quick Links
+                </h5>
+
+                <p>
+                    <a href="index.html"
+                    class="text-light text-decoration-none">
+                        Home
+                    </a>
+                </p>
+
+                <p>
+                    <a href="menu.html"
+                    class="text-light text-decoration-none">
+                        Menu
+                    </a>
+                </p>
+
+                <p>
+                    <a href="about.html"
+                    class="text-light text-decoration-none">
+                        About
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html"
+                    class="text-light text-decoration-none">
+                        Contact
+                    </a>
+                </p>
+
+                <p>
+                    <a href="reservation.html"
+                    class="text-light text-decoration-none">
+                        Reservations
+                    </a>
+                </p>
+
+            </div>
+
+            <!-- CONTACT -->
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4">
+
+                <h5 class="text-warning mb-4">
+                    Contact
+                </h5>
+
+                <p>
+                    <i class="fas fa-phone me-2"></i>
+                    +267 123 4567
+                </p>
+
+                <p>
+                    <i class="fas fa-envelope me-2"></i>
+                    info@aestheticcafe.com
+                </p>
+
+                <p>
+                    <i class="fas fa-location-dot me-2"></i>
+                    Gaborone, Botswana
+                </p>
+
+            </div>
+
+            <!-- SOCIAL -->
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-4">
+
+                <h5 class="text-warning mb-4">
+                    Follow Us
+                </h5>
+
+                <a href="#"
+                class="btn btn-outline-light btn-floating m-1">
+
+                    <i class="fab fa-instagram"></i>
+
+                </a>
+
+                <a href="#"
+                class="btn btn-outline-light btn-floating m-1">
+
+                    <i class="fab fa-facebook-f"></i>
+
+                </a>
+
+                <a href="#"
+                class="btn btn-outline-light btn-floating m-1">
+
+                    <i class="fab fa-tiktok"></i>
+
+                </a>
+
+                <a href="#"
+                class="btn btn-outline-light btn-floating m-1">
+
+                    <i class="fab fa-twitter"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <hr class="mb-4">
+
+        <!-- COPYRIGHT -->
+        <div class="text-center">
+
+            <p class="mb-0">
+                © 2026 Aesthetic Café.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
