@@ -5,145 +5,441 @@
 
     <meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
 
-    <title>Contact | Aesthetic Café</title>
+    <title>Contact Us - Aesthetic Café</title>
 
-    <!-- Bootstrap CSS -->
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet">
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
 
-    <!-- CSS FILE -->
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
+    <!-- CUSTOM CSS -->
     <link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
- <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-    <div class="container-fluid">
 
-        <a class="navbar-brand" href="index.html">
+<!-- CUSTOM CURSOR -->
+<div class="cursor"></div>
+<div class="cursor-dot"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+
+    <div class="container">
+
+        <!-- LOGO -->
+        <a class="navbar-brand logo" href="index.html">
             Aesthetic Café
         </a>
 
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <!-- MOBILE BUTTON -->
+        <button class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+
             <span class="navbar-toggler-icon"></span>
+
         </button>
 
-        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <!-- NAV LINKS -->
+        <div class="collapse navbar-collapse justify-content-end"
+        id="navbarNav">
+
             <ul class="navbar-nav">
 
-                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
-                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                <li class="nav-item"><a class="nav-link" href="thankyou.html">Thank You</a></li>
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="menu.html">
+                        Menu
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">
+                        About
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="contact.html">
+                        Contact
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="reservation.html">
+                        Reservations
+                    </a>
+                </li>
 
             </ul>
+
         </div>
-
-    </div>
-</nav>
-
-        <!-- SEARCH BAR -->
-
-        <form class="d-flex">
-
-            <input class="form-control search-bar" type="search" placeholder="Search...">
-
-        </form>
 
     </div>
 
 </nav>
 
+<!-- HERO -->
+<section class="contact-hero">
 
-        
-    <!-- CONTACT SECTION -->
+    <div class="hero-overlay"></div>
 
-    <section class="contact-container">
+    <div class="container text-center">
 
-        <div class="contact-box">
+        <h1 class="contact-title">
+            Get In Touch
+        </h1>
 
-            <h1 class="contact-title">
-                Contact Us
-            </h1>
+        <p class="contact-subtitle">
+            We'd love to hear from you.
+            Reach out for reservations,
+            collaborations or enquiries.
+        </p>
 
-            <p class="contact-subtitle">
-                We'd love to hear from you. Reach out for reservations,
-                questions, or feedback.
-            </p>
+    </div>
 
-            <!-- CONTACT FORM -->
+</section>
 
-            <form class="contact-form">
+<!-- CONTACT SECTION -->
+<section class="contact-page py-5">
 
-                <input type="text" placeholder="Full Name" required>
+    <div class="container">
 
-                <input type="email" placeholder="Email Address" required>
+        <div class="row g-5 align-items-center">
 
-                <input type="text" placeholder="Subject">
+            <!-- LEFT INFO -->
+            <div class="col-lg-5">
 
-                <textarea placeholder="Your Message"></textarea>
+                <div class="contact-info-box">
 
-                <button type="submit">
-                    Send Message
-                </button>
+                    <h2>
+                        Contact Information
+                    </h2>
 
-            </form>
-            <form class="contact-form" action="thankyou.html" method="GET"></form>
+                    <p class="contact-text">
+                        Experience luxury dining,
+                        handcrafted coffee and
+                        unforgettable moments
+                        in the heart of Gaborone.
+                    </p>
+
+                    <!-- PHONE -->
+                    <div class="info-card">
+
+                        <i class="fas fa-phone"></i>
+
+                        <div>
+
+                            <h5>Phone</h5>
+
+                            <p>+267 123 4567</p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- EMAIL -->
+                    <div class="info-card">
+
+                        <i class="fas fa-envelope"></i>
+
+                        <div>
+
+                            <h5>Email</h5>
+
+                            <p>aestheticcafe@gmail.com</p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- LOCATION -->
+                    <div class="info-card">
+
+                        <i class="fas fa-location-dot"></i>
+
+                        <div>
+
+                            <h5>Location</h5>
+
+                            <p>Gaborone, Botswana</p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- HOURS -->
+                    <div class="info-card">
+
+                        <i class="fas fa-clock"></i>
+
+                        <div>
+
+                            <h5>Opening Hours</h5>
+
+                            <p>
+                                Mon - Sun <br>
+                                8:00 AM - 11:00 PM
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT FORM -->
+            <div class="col-lg-7">
+
+                <div class="contact-form-box">
+
+                    <h2 class="mb-4">
+                        Send Us A Message
+                    </h2>
+
+                    <form>
+
+                        <div class="row">
+
+                            <!-- NAME -->
+                            <div class="col-md-6 mb-4">
+
+                                <input type="text"
+                                class="form-control luxury-input"
+                                placeholder="Your Name"
+                                required>
+
+                            </div>
+
+                            <!-- EMAIL -->
+                            <div class="col-md-6 mb-4">
+
+                                <input type="email"
+                                class="form-control luxury-input"
+                                placeholder="Your Email"
+                                required>
+
+                            </div>
+
+                        </div>
+
+                        <!-- SUBJECT -->
+                        <div class="mb-4">
+
+                            <input type="text"
+                            class="form-control luxury-input"
+                            placeholder="Subject">
+
+                        </div>
+
+                        <!-- MESSAGE -->
+                        <div class="mb-4">
+
+                            <textarea
+                            class="form-control luxury-input"
+                            rows="6"
+                            placeholder="Your Message"></textarea>
+
+                        </div>
+
+                        <!-- BUTTON -->
+                        <button type="submit"
+                        class="btn hero-btn">
+
+                            Send Message
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
 
         </div>
 
-    </section>
+    </div>
 
-    <!-- FOOTER -->
+</section>
 
-    <footer>
+<!-- CTA -->
+<section class="cta-section text-center py-5">
 
-        <div class="footer-content">
+    <div class="container">
 
-            <div>
+        <h1>
+            Reserve Your Luxury Experience
+        </h1>
 
-                <h3>Aesthetic Café</h3>
+        <p>
+            Coffee, cocktails and unforgettable memories await.
+        </p>
 
-                <p>
-                    Elegant coffee • Relaxing atmosphere • Premium experience
+        <a href="reservation.html"
+        class="btn hero-btn">
+            Book A Table
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="custom-footer text-white pt-5 pb-4">
+
+    <div class="container text-md-start">
+
+        <div class="row">
+
+            <!-- BRAND -->
+            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+
+                <h2 class="fw-bold text-warning">
+                    Aesthetic Café
+                </h2>
+
+                <p class="text-light">
+                    Premium coffee, luxury dining
+                    and unforgettable aesthetic
+                    experiences in the heart
+                    of Gaborone.
                 </p>
 
             </div>
 
-            <div>
+            <!-- LINKS -->
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
 
-                <h4>Contact</h4>
+                <h5 class="text-warning mb-4">
+                    Quick Links
+                </h5>
 
-                <p>+267 123 4567</p>
+                <p>
+                    <a href="index.html"
+                    class="text-light text-decoration-none">
+                        Home
+                    </a>
+                </p>
 
-                <p>aestheticcafe@gmail.com</p>
+                <p>
+                    <a href="menu.html"
+                    class="text-light text-decoration-none">
+                        Menu
+                    </a>
+                </p>
+
+                <p>
+                    <a href="about.html"
+                    class="text-light text-decoration-none">
+                        About
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html"
+                    class="text-light text-decoration-none">
+                        Contact
+                    </a>
+                </p>
 
             </div>
 
-            <div>
+            <!-- CONTACT -->
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4">
 
-                <h4>Location</h4>
+                <h5 class="text-warning mb-4">
+                    Contact
+                </h5>
 
-                <p>Gaborone, Botswana</p>
+                <p>
+                    <i class="fas fa-phone me-2"></i>
+                    +267 123 4567
+                </p>
+
+                <p>
+                    <i class="fas fa-envelope me-2"></i>
+                    info@aestheticcafe.com
+                </p>
+
+                <p>
+                    <i class="fas fa-location-dot me-2"></i>
+                    Gaborone, Botswana
+                </p>
+
+            </div>
+
+            <!-- SOCIAL -->
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-4">
+
+                <h5 class="text-warning mb-4">
+                    Follow Us
+                </h5>
+
+                <a href="#"
+                class="btn btn-outline-light btn-floating m-1">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="#"
+                class="btn btn-outline-light btn-floating m-1">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="#"
+                class="btn btn-outline-light btn-floating m-1">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+
+                <a href="#"
+                class="btn btn-outline-light btn-floating m-1">
+                    <i class="fab fa-twitter"></i>
+                </a>
 
             </div>
 
         </div>
 
-        <p class="rights">
-            © 2026 Aesthetic Café. All Rights Reserved.
-        </p>
+        <hr class="mb-4">
 
-    </footer>
+        <!-- COPYRIGHT -->
+        <div class="text-center">
 
-    <!-- Bootstrap JS -->
+            <p class="mb-0">
+                © 2026 Aesthetic Café.
+                All Rights Reserved.
+            </p>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- CUSTOM JS -->
+<script src="script.js"></script>
 
 </body>
-
 </html>
